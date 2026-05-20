@@ -1,0 +1,169 @@
+body{
+    background-color: #7e7878;
+}
+@import url('https://fonts.googleapis.com/css2?family=Cause&family=Sansita:wght@700&display=swap');
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Cause", serif;
+}
+body{
+    background-color: #635c5c;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+.logo:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 6px 12px rgba(0, 173, 181, 0.4));
+}
+.navigation ul{
+
+    list-style-type: none; /* إزالة النقاط السوداء */
+    display: flex; /* تحويل العناصر لترتيب أفقي */
+    gap: 2rem; /* إضافة مسافة بين العناصر */
+
+}
+.navigation a{
+    text-decoration: none;
+    color: #EEEEEE;
+}
+.navigation a:hover{
+    color: #00ADB5;
+}
+hr{
+    opacity: 10%;
+}
+
+/* الحاوية الرئيسية للقسم */
+#Aboutme {
+    display: flex;
+    justify-content: center;
+    padding: 8rem 2rem;
+    background-color: #222831; /* لون خلفية غامق ليتناسب مع ألوانك */
+}
+
+.about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 6rem;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.about-img {
+    width: 350px;
+    height: auto;
+    filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.3)); /* تأثير ظل خفيف للصورة */
+}
+
+.text-Container {
+    flex: 1; /* جعل النص يأخذ المساحة المتبقية */
+}
+
+.text-Title {
+    display: flex;
+    align-items: baseline; /* محاذاة العناوين بشكل أفضل */
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-Name { font-size: 3rem; color: #EEEEEE; margin: 0; }
+.about-Title { font-size: 3.5rem; color: #00ADB5; margin: 0; }
+
+.about-Par {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(238, 238, 238, 0.8);
+    margin-bottom: 2rem;
+}
+
+/* تحسين الأزرار */
+.btn-primary {
+    padding: 0.8rem 2rem;
+    background-color: #00ADB5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #008f96;
+    transform: translateY(-3px);
+}
+
+/* تنسيق تجاوبي للموبايل */
+@media (max-width: 768px) {
+    .about-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .text-Title { justify-content: center; }
+}
+
+.work {
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    border-radius: 16px;
+    padding: 3rem 4rem;
+    margin: 5rem 0;
+}
+
+.Works-Container {
+    max-width: 1200px;
+    margin: 0 auto 3rem auto;
+}
+
+.My-Projects {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* تنسيق القائمة */
+.projects-list {
+    display: flex;
+    justify-content: center; /* توسيط الصور */
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    flex-wrap: wrap; /* لجعل الصور تنزل لسطر جديد في الشاشات الصغيرة */
+}
+
+/* تحسين الصور */
+.projects-list li img {
+    width: 250px;      /* تحديد عرض مناسب للصور */
+    height: 250px;     /* تحديد طول مناسب للصور */
+    object-fit: contain;
+    transition: transform 0.4s ease;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05); /* خلفية خفيفة للصور */
+    padding: 1rem;
+}
+
+.projects-list li img:hover {
+    transform: scale(1.1); /* تأثير تكبير بسيط وأنيق */
+}
+
